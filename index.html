@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharaneesh G V</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --dark-bg: #0f172a;
+  --card-bg: #1e293b;
+  --light-text: #f8fafc;
+  --gray-text: #cbd5e1;
+  --border-color: #334155;
+  --primary-blue: #3b82f6;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--dark-bg);
+  color: var(--light-text);
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+a { color: var(--primary-blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Header */
+header {
+  background: rgba(15, 23, 42, 0.95);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid var(--border-color);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+.btn {
+  background: var(--primary-blue);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Sections */
+section {
+  max-width: 960px;
+  margin: 60px auto;
+}
+h1, h2, h3 { font-weight: 600; margin: 0 0 12px; }
+h1 { font-size: 2.2rem; }
+h2 {
+  font-size: 1.6rem;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--primary-blue);
+}
+h3 { font-size: 1.2rem; }
+p { color: var(--gray-text); margin: 0 0 12px; }
+
+/* Cards & Grids */
+.card {
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.tag {
+  display: inline-block;
+  background: rgba(59, 130, 246, 0.15);
+  color: var(--primary-blue);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  margin-right: 8px;
+  margin-bottom: 6px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+@media (max-width: 768px) {
+  .contact-grid,
+  .grid { grid-template-columns: 1fr; }
+  nav { flex-direction: column; gap: 16px; }
+}
+
+/* Forms */
+.form-group { margin-bottom: 12px; }
+input, textarea {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--light-text);
+}
+textarea { min-height: 100px; }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px 0 20px;
+  border-top: 1px solid var(--border-color);
+  color: var(--gray-text);
+  font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Dharaneesh G V</h1>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certs">Certifications</a>
+      <a href="#contact" class="btn">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section id="home">
+    <h1>Dharaneesh G V</h1>
+    <p style="font-size: 1.1rem; max-width: 600px;">
+      CSE sophomore at Bannari Amman Institute of Technology.  
+      Learning AWS and cloud basics. Building small projects to practice.
+    </p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="card">
+      <p>I’m a 2nd-year Computer Science student from Coimbatore, Tamil Nadu.</p>
+      <p>I started learning AWS in 2024 using free-tier labs and official documentation. I’m not an expert — just someone trying to understand how cloud tech works, one service at a time.</p>
+      <p>Hobbies: coding, listening to music, light gaming, and exploring how things work.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills (Learning)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AWS Basics</h3>
+        <div>
+          <span class="tag">EC2</span>
+          <span class="tag">S3</span>
+          <span class="tag">Lambda</span>
+          <span class="tag">IAM</span>
+          <span class="tag">CloudFront</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Development</h3>
+        <div>
+          <span class="tag">Python</span>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">Git</span>
+          <span class="tag">Bash</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <div>
+          <span class="tag">Linux CLI</span>
+          <span class="tag">AWS Console</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects (Beginner Level)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Static Website on AWS</h3>
+        <p>Uploaded HTML/CSS to S3, added CloudFront and HTTPS. Still figuring out custom domains.</p>
+      </div>
+      <div class="card">
+        <h3>EC2 Web Server</h3>
+        <p>Launched Ubuntu EC2, installed Apache, hosted a test page. Learned about security groups.</p>
+      </div>
+      <div class="card">
+        <h3>Simple Contact Form</h3>
+        <p>Frontend form → Lambda (Python) → email via SES. Works locally; debugging email delivery.</p>
+      </div>
+      <div class="card">
+        <h3>This Portfolio</h3>
+        <p>Built with HTML and CSS. No frameworks — just practice and lots of trial & error.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs">
+    <h2>Certifications</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AWS Cloud Practitioner (In Progress)</h3>
+        <p>Studying official AWS training. Target exam: Q2 2025.</p>
+      </div>
+      <div class="card">
+        <h3>Google IT Automation with Python</h3>
+        <p>Coursera. Completed modules on scripting, Git, and automation basics.</p>
+      </div>
+      <div class="card">
+        <h3>AWS Cloud Quest: Cloud Practitioner</h3>
+        <p>Gamified learning on AWS Skills Builder. Completed core modules.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div class="card">
+        <p><i class="fas fa-envelope"></i> &nbsp; <a href="mailto:dharaneeshgv.cs24@bitsathy.ac.in">dharaneeshgv.cs24@bitsathy.ac.in</a></p>
+        <p><i class="fas fa-phone"></i> &nbsp; +91 9042075977</p>
+        <p><i class="fab fa-linkedin"></i> &nbsp; <a href="https://linkedin.com/in/dharaneesh-g-v-41a868354" target="_blank">linkedin.com/in/dharaneesh-g-v</a></p>
+        <p><strong>Location:</strong> Coimbatore, Tamil Nadu</p>
+      </div>
+      <div class="card">
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Email" required>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Message"></textarea>
+          </div>
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Dharaneesh G V &copy; 2025</p>
+  <p>Student | AWS Learner</p>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+  alert('Message received — I’ll reply soon. Thanks!');
+  e.target.reset();
+});
+</script>
+
+</body>
+</html>
